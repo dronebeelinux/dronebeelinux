@@ -1,4 +1,9 @@
-## Hi there 👋
+<a href="https://certdirectory.io/profile/tom-klingenberg?utm_source=github&utm_medium=readme">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://certdirectory.io/badge/tom-klingenberg.svg?style=card&theme=dark">
+    <img alt="Tom Klingenberg on CertDirectory" src="https://certdirectory.io/badge/tom-klingenberg.svg?style=card">
+  </picture>
+</a>
 
 <!--
 **dronebeelinux/dronebeelinux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
