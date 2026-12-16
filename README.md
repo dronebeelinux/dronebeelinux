@@ -33,7 +33,7 @@ Off the clock, I'm a beekeeper and homesteader. Yes, the guy keeping your cluste
 - 📊 KCNA — Kubernetes and Cloud Native Associate
 - 🔐 KCSA — Kubernetes and Cloud Native Security Associate
 
-🌟 **13 of 16 toward Golden Kubestronaut** — 3 to go.
+🌟 **14 of 16 toward Golden Kubestronaut** — 3 to go.
 
 **Golden Kubestronaut roadmap — 16 CNCF & Linux Foundation certifications:**
 
