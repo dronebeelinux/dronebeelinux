@@ -52,7 +52,7 @@ Off the clock, I'm a beekeeper and homesteader. Yes, the guy keeping your cluste
 | OTCA — OpenTelemetry Certified Associate | ✅ |
 | KCA — Kyverno Certified Associate | ✅ |
 | LFCS — Linux Foundation Certified Systems Administrator | ✅ |
-| CBA — Backstage Certified Associate | 🔄 In Progress |
+| CBA — Backstage Certified Associate | ✅ |
 | CNPA — Cloud Native Platform Engineering Associate | 🔄 In Progress |
 | CNPE — Cloud Native Platform Engineering Professional | 🔄 In Progress |
 
