@@ -33,7 +33,7 @@ Off the clock, I'm a beekeeper and homesteader. Yes, the guy keeping your cluste
 - 📊 KCNA — Kubernetes and Cloud Native Associate
 - 🔐 KCSA — Kubernetes and Cloud Native Security Associate
 
-🌟 **14 of 16 toward Golden Kubestronaut** — 3 to go.
+🌟 **15 of 16 toward Golden Kubestronaut** — 1 to go.
 
 **Golden Kubestronaut roadmap — 16 CNCF & Linux Foundation certifications:**
 
@@ -53,7 +53,7 @@ Off the clock, I'm a beekeeper and homesteader. Yes, the guy keeping your cluste
 | KCA — Kyverno Certified Associate | ✅ |
 | LFCS — Linux Foundation Certified Systems Administrator | ✅ |
 | CBA — Backstage Certified Associate | ✅ |
-| CNPA — Cloud Native Platform Engineering Associate | 🔄 In Progress |
+| CNPA — Cloud Native Platform Engineering Associate | ✅ |
 | CNPE — Cloud Native Platform Engineering Professional | 🔄 In Progress |
 
 ## Microsoft
